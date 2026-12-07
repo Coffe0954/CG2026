@@ -1,0 +1,21 @@
+# ninja log v5
+62	123	1796644183727658300	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-mkdir	dff75a6504b2ad6e
+62	123	1796644183727658300	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-mkdir	dff75a6504b2ad6e
+131	12389	1796644195917719800	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-download	2ebd22aff52ab76b
+131	12389	1796644195917719800	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-download	2ebd22aff52ab76b
+12395	12624	0	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-update	a9f9272aa22bec4
+12395	12624	0	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-update	a9f9272aa22bec4
+12628	12660	1796644196185601100	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-patch	91ee1cc3c8a91033
+12628	12660	1796644196185601100	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-patch	91ee1cc3c8a91033
+12666	12695	1796644196217605800	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-configure	ed3d251c82c94aa4
+12666	12695	1796644196217605800	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-configure	ed3d251c82c94aa4
+12701	12731	1796644196255248000	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-build	ad1f46e0d839a0cd
+12701	12731	1796644196255248000	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-build	ad1f46e0d839a0cd
+12737	12766	1796644196287692900	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-install	92d16e45177769df
+12737	12766	1796644196287692900	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-install	92d16e45177769df
+12772	12801	1796644196324247000	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-test	7877bba6f2a0b7d4
+12772	12801	1796644196324247000	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-test	7877bba6f2a0b7d4
+12806	12848	1796644196371259700	CMakeFiles/vulkanmemoryallocator-populate-complete	9db3558599882408
+12806	12848	1796644196371259700	vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-done	9db3558599882408
+12806	12848	1796644196371259700	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/vulkanmemoryallocator-populate-complete	9db3558599882408
+12806	12848	1796644196371259700	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/vulkanmemoryallocator-subbuild/vulkanmemoryallocator-populate-prefix/src/vulkanmemoryallocator-populate-stamp/vulkanmemoryallocator-populate-done	9db3558599882408

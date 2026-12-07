@@ -1,0 +1,37 @@
+# ninja log v5
+9279	9309	1796643925041917900	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-install	e18376976bb9aed6
+60	118	1796643915898264200	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-mkdir	192dbdc2c0b3d869
+9246	9274	1796643925004095700	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-build	f159c016ef4c1287
+9212	9241	1796643924972827000	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-configure	8e0d2f1a68582909
+9179	9207	1796643924936153800	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-patch	97ca680f094586b8
+9179	9207	1796643924936153800	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-patch	97ca680f094586b8
+9212	9241	1796643924972827000	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-configure	8e0d2f1a68582909
+9352	9398	1796643925131941700	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-done	a55699b35fc0c69
+9246	9274	1796643925004095700	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-build	f159c016ef4c1287
+9352	9398	1796643925131941700	CMakeFiles/vk-bootstrap-populate-complete	a55699b35fc0c69
+9315	9346	1796643925079065100	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-test	c5a6783a53cb3515
+126	8946	1796643924670362200	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-download	e6497ee85e2d654c
+9352	9398	1796643925131941700	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-done	a55699b35fc0c69
+9315	9346	1796643925079065100	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-test	c5a6783a53cb3515
+126	8946	1796643924670362200	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-download	e6497ee85e2d654c
+8952	9175	0	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-update	fa6123ba6ec5d8ef
+9352	9398	1796643925131941700	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate-complete	a55699b35fc0c69
+9279	9309	1796643925041917900	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-install	e18376976bb9aed6
+60	118	1796643915898264200	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-mkdir	192dbdc2c0b3d869
+8952	9175	0	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-update	fa6123ba6ec5d8ef
+79	326	0	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-update	fa6123ba6ec5d8ef
+79	326	0	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-update	fa6123ba6ec5d8ef
+332	360	1796644052418851400	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-patch	97ca680f094586b8
+332	360	1796644052418851400	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-patch	97ca680f094586b8
+366	395	1796644052458369000	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-configure	8e0d2f1a68582909
+366	395	1796644052458369000	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-configure	8e0d2f1a68582909
+402	432	1796644052495966700	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-build	f159c016ef4c1287
+402	432	1796644052495966700	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-build	f159c016ef4c1287
+438	470	1796644052522037400	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-install	e18376976bb9aed6
+438	470	1796644052522037400	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-install	e18376976bb9aed6
+477	506	1796644052569054800	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-test	c5a6783a53cb3515
+477	506	1796644052569054800	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-test	c5a6783a53cb3515
+512	560	1796644052619518300	CMakeFiles/vk-bootstrap-populate-complete	a55699b35fc0c69
+512	560	1796644052619518300	vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-done	a55699b35fc0c69
+512	560	1796644052619518300	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate-complete	a55699b35fc0c69
+512	560	1796644052619518300	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-done	a55699b35fc0c69

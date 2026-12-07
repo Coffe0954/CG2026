@@ -1,0 +1,37 @@
+# ninja log v5
+28620	28649	1796643897689853300	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	4cc8061b250d35af
+28585	28615	1796643897654365300	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	e94090b2531baa41
+28552	28579	1796643897617725200	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	ce8bc7f82b6f7aa4
+28520	28547	1796643897580647400	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	a356d3a856b1a773
+28585	28615	1796643897654365300	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	e94090b2531baa41
+28620	28649	1796643897689853300	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	4cc8061b250d35af
+28520	28547	1796643897580647400	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	a356d3a856b1a773
+28690	28736	1796643897777968800	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	cafa59eee22a9c8
+120	28288	1796643897317601900	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	2f2e96cdee250dd1
+28295	28516	0	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	301755facf597815
+28690	28736	1796643897777968800	CMakeFiles/glfw-populate-complete	cafa59eee22a9c8
+28654	28685	1796643897727808800	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	d960a5540499756a
+28654	28685	1796643897727808800	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	d960a5540499756a
+28295	28516	0	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	301755facf597815
+59	113	1796643869203101900	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	204c7b30d68cad63
+59	113	1796643869203101900	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	204c7b30d68cad63
+28690	28736	1796643897777968800	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	cafa59eee22a9c8
+120	28288	1796643897317601900	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	2f2e96cdee250dd1
+28552	28579	1796643897617725200	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	ce8bc7f82b6f7aa4
+28690	28736	1796643897777968800	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	cafa59eee22a9c8
+90	347	0	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	301755facf597815
+90	347	0	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	301755facf597815
+353	391	1796644044772376500	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	a356d3a856b1a773
+353	391	1796644044772376500	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	a356d3a856b1a773
+400	444	1796644044827720900	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	ce8bc7f82b6f7aa4
+400	444	1796644044827720900	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	ce8bc7f82b6f7aa4
+450	483	1796644044865994000	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	e94090b2531baa41
+450	483	1796644044865994000	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	e94090b2531baa41
+489	525	1796644044908315300	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	4cc8061b250d35af
+489	525	1796644044908315300	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	4cc8061b250d35af
+532	564	1796644044946630400	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	d960a5540499756a
+532	564	1796644044946630400	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	d960a5540499756a
+569	615	1796644045003020500	CMakeFiles/glfw-populate-complete	cafa59eee22a9c8
+569	615	1796644045003020500	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	cafa59eee22a9c8
+569	615	1796644045003020500	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	cafa59eee22a9c8
+569	615	1796644045003020500	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	cafa59eee22a9c8

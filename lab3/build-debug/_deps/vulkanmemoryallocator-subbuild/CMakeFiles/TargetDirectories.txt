@@ -1,0 +1,3 @@
+/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/vulkanmemoryallocator-populate.dir
+/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/edit_cache.dir
+/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,82 @@
+# ninja log v5
+388	409	1796644235634194700	_deps/glfw-build/src/viewporter-client-protocol.h	b6c58331b9d47416
+388	409	1796644235634194700	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/viewporter-client-protocol.h	b6c58331b9d47416
+389	436	1796644235636809600	_deps/glfw-build/src/viewporter-client-protocol-code.h	2631534a0d3b1e40
+389	436	1796644235636809600	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/viewporter-client-protocol-code.h	2631534a0d3b1e40
+391	443	1796644235655203600	_deps/glfw-build/src/xdg-shell-client-protocol-code.h	ae926ba3f5a98d91
+391	443	1796644235655203600	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/xdg-shell-client-protocol-code.h	ae926ba3f5a98d91
+392	448	1796644235643527100	_deps/glfw-build/src/idle-inhibit-unstable-v1-client-protocol.h	a4c18e63b1884030
+392	448	1796644235643527100	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/idle-inhibit-unstable-v1-client-protocol.h	a4c18e63b1884030
+394	454	1796644235646027600	_deps/glfw-build/src/idle-inhibit-unstable-v1-client-protocol-code.h	9609f0e8629d9446
+394	454	1796644235646027600	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/idle-inhibit-unstable-v1-client-protocol-code.h	9609f0e8629d9446
+395	461	1796644235655203600	_deps/glfw-build/src/pointer-constraints-unstable-v1-client-protocol.h	e5e819ffc7522e70
+395	461	1796644235655203600	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/pointer-constraints-unstable-v1-client-protocol.h	e5e819ffc7522e70
+396	468	1796644235655203600	_deps/glfw-build/src/pointer-constraints-unstable-v1-client-protocol-code.h	83d1065ac099d725
+396	468	1796644235655203600	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/pointer-constraints-unstable-v1-client-protocol-code.h	83d1065ac099d725
+398	475	1796644235660385100	_deps/glfw-build/src/relative-pointer-unstable-v1-client-protocol.h	4f483c7a20d1b17f
+398	475	1796644235660385100	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/relative-pointer-unstable-v1-client-protocol.h	4f483c7a20d1b17f
+379	495	1796644235683543300	_deps/glfw-build/src/wayland-client-protocol.h	1eee5dd4e232a3f1
+379	495	1796644235683543300	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/wayland-client-protocol.h	1eee5dd4e232a3f1
+385	504	1796644235663469600	_deps/glfw-build/src/wayland-client-protocol-code.h	efede893461b3b05
+385	504	1796644235663469600	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/wayland-client-protocol-code.h	efede893461b3b05
+390	511	1796644235662451600	_deps/glfw-build/src/xdg-shell-client-protocol.h	7e1a82e1ad91ef3c
+390	511	1796644235662451600	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/xdg-shell-client-protocol.h	7e1a82e1ad91ef3c
+434	516	1796644235680631100	_deps/glfw-build/src/relative-pointer-unstable-v1-client-protocol-code.h	156e6ff9df6dbf94
+434	516	1796644235680631100	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/relative-pointer-unstable-v1-client-protocol-code.h	156e6ff9df6dbf94
+441	529	1796644235685931800	_deps/glfw-build/src/fractional-scale-v1-client-protocol.h	6f96e45b6066a1e8
+441	529	1796644235685931800	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/fractional-scale-v1-client-protocol.h	6f96e45b6066a1e8
+446	535	1796644235690296300	_deps/glfw-build/src/fractional-scale-v1-client-protocol-code.h	f4ad5df57dce6124
+446	535	1796644235690296300	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/fractional-scale-v1-client-protocol-code.h	f4ad5df57dce6124
+452	543	1796644235696135100	_deps/glfw-build/src/xdg-activation-v1-client-protocol.h	d16e0f6b70cd8131
+452	543	1796644235696135100	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/xdg-activation-v1-client-protocol.h	d16e0f6b70cd8131
+459	551	1796644235702833500	_deps/glfw-build/src/xdg-activation-v1-client-protocol-code.h	f12cb4c42924add3
+459	551	1796644235702833500	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/xdg-activation-v1-client-protocol-code.h	f12cb4c42924add3
+466	558	1796644235714328700	_deps/glfw-build/src/xdg-decoration-unstable-v1-client-protocol.h	7c674d03eca10c5e
+466	558	1796644235714328700	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/xdg-decoration-unstable-v1-client-protocol.h	7c674d03eca10c5e
+472	565	1796644235719947800	_deps/glfw-build/src/xdg-decoration-unstable-v1-client-protocol-code.h	ed3d569eb7985180
+472	565	1796644235719947800	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/build-debug/_deps/glfw-build/src/xdg-decoration-unstable-v1-client-protocol-code.h	ed3d569eb7985180
+372	628	1796644235807200600	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/shaders/marker.frag.spv	bae93828512385e
+374	642	1796644235803738400	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/shaders/marker.vert.spv	396ecfed519ddb5
+375	653	1796644235820483400	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/shaders/object.frag.spv	92ee52881cf6e860
+376	662	1796644235816943200	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/shaders/object.vert.spv	7f3cbf0bb1a9b9e4
+378	677	1796644235824731400	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab4/shaders/shadow.vert.spv	794e7d62a742150d
+658	1653	1796644236828182100	_deps/glfw-build/src/CMakeFiles/glfw.dir/null_joystick.c.o	8276bda5cb8011ac
+573	1741	1796644236886853000	_deps/glfw-build/src/CMakeFiles/glfw.dir/context.c.o	83f61ee6e752fbd3
+579	1761	1796644236862472500	_deps/glfw-build/src/CMakeFiles/glfw.dir/init.c.o	54235caa8090311d
+589	1788	1796644236908804600	_deps/glfw-build/src/CMakeFiles/glfw.dir/monitor.c.o	4cb02e55d554106a
+596	1812	1796644236860846300	_deps/glfw-build/src/CMakeFiles/glfw.dir/platform.c.o	2596e03cd9c65d7e
+605	1840	1796644236898681900	_deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.o	226e6b85a7b3aea7
+606	1872	1796644236931148900	_deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.o	ce5aaa23cbc9428b
+613	1901	1796644236917004800	_deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.o	cc13243909680d2d
+617	1929	1796644236903152900	_deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.o	5b795ede7a784a1f
+622	1956	1796644236889747700	_deps/glfw-build/src/CMakeFiles/glfw.dir/null_init.c.o	545f6458dabc7ed0
+633	1987	1796644236903152900	_deps/glfw-build/src/CMakeFiles/glfw.dir/null_monitor.c.o	e22fee9118f2ec0f
+647	2023	1796644236922591800	_deps/glfw-build/src/CMakeFiles/glfw.dir/null_window.c.o	be322203604d8cb
+667	2052	1796644236858799700	_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_module.c.o	620dfb9e85f4942d
+584	2078	1796644236945296900	_deps/glfw-build/src/CMakeFiles/glfw.dir/input.c.o	90a89e88ed464c69
+1771	2688	1796644237867860400	CMakeFiles/cg-lab4.dir/_deps/imgui-src/backends/imgui_impl_glfw.cpp.o	b49fbdf0951c1535
+1799	2793	1796644237957039800	CMakeFiles/cg-lab4.dir/_deps/imgui-src/backends/imgui_impl_vulkan.cpp.o	35aa168a00f96adf
+1968	2877	1796644238048515100	_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_time.c.o	3849bc6a385ad4c4
+2000	2906	1796644238067410700	_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_thread.c.o	c1bc437d2e071fcd
+2062	3057	1796644238223850500	_deps/glfw-build/src/CMakeFiles/glfw.dir/x11_monitor.c.o	e1af2f034880cb57
+2036	3111	1796644238273959800	_deps/glfw-build/src/CMakeFiles/glfw.dir/x11_init.c.o	f29bb03b04157143
+2091	3312	1796644238470065100	_deps/glfw-build/src/CMakeFiles/glfw.dir/x11_window.c.o	1cf81bf5e9bccba4
+684	3381	1796644238534166700	CMakeFiles/cg-lab4.dir/source/main.cpp.o	51c1722aa0f1b922
+2702	3472	1796644238632002500	_deps/glfw-build/src/CMakeFiles/glfw.dir/xkb_unicode.c.o	29263249face1202
+2810	3676	1796644238828199500	_deps/glfw-build/src/CMakeFiles/glfw.dir/glx_context.c.o	26ad72ff1f1bb8de
+2919	3786	1796644238941361900	_deps/glfw-build/src/CMakeFiles/glfw.dir/wl_monitor.c.o	f13201444accf1e8
+2881	3955	1796644239108981900	_deps/glfw-build/src/CMakeFiles/glfw.dir/wl_init.c.o	4114f54d65fed4bc
+3127	4040	1796644239191140200	_deps/glfw-build/src/CMakeFiles/glfw.dir/linux_joystick.c.o	8f2b2163b7df64d7
+3323	4112	1796644239264897000	_deps/glfw-build/src/CMakeFiles/glfw.dir/posix_poll.c.o	93fcf9593991e3a4
+3061	4346	1796644239496876300	_deps/glfw-build/src/CMakeFiles/glfw.dir/wl_window.c.o	bcc59cffebfeb044
+1939	4603	1796644239750395600	CMakeFiles/cg-lab4.dir/_deps/imgui-src/imgui_demo.cpp.o	ae1cbbbd0223aef6
+487	4748	1796644239884947700	_deps/vk-bootstrap-build/CMakeFiles/vk-bootstrap.dir/src/VkBootstrap.cpp.o	63c5b64ac27d1b73
+1884	5312	1796644240459007800	CMakeFiles/cg-lab4.dir/_deps/imgui-src/imgui_tables.cpp.o	910ab81c22631813
+4356	5444	1796644240600596300	_deps/glfw-build/src/libglfw3.a	f15f1465488b08d6
+4762	5785	1796644240946319600	_deps/vk-bootstrap-build/libvk-bootstrap.a	f3b1e43d918d1144
+1853	5986	1796644241132486800	CMakeFiles/cg-lab4.dir/_deps/imgui-src/imgui_draw.cpp.o	af774a645782f01
+1912	6299	1796644241447432600	CMakeFiles/cg-lab4.dir/_deps/imgui-src/imgui_widgets.cpp.o	425672b23ed0693a
+1747	6580	1796644241728903200	CMakeFiles/cg-lab4.dir/source/application.cpp.o	da0e13b5cf2593c4
+1824	6850	1796644241996346000	CMakeFiles/cg-lab4.dir/_deps/imgui-src/imgui.cpp.o	3db1663151c1b0a7
+1734	7109	1796644242248015000	CMakeFiles/cg-lab4.dir/source/graphics_internal.cpp.o	56439bb4182add89
+7118	9652	1796644244769110100	cg-lab4	422d28626101509f

@@ -1,0 +1,37 @@
+# ninja log v5
+27141	27170	1796643970506554500	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build	76e94d356462fe2e
+27211	27241	1796643970580435800	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test	6b32665a412d1f07
+27107	27136	1796643970474765300	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure	d693340d439bbf98
+27107	27136	1796643970474765300	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure	d693340d439bbf98
+27246	27291	1796643970630792100	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/CMakeFiles/imgui-populate-complete	1d11f736229d6252
+27073	27101	1796643970437893700	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch	9d1d2b288b05bb9b
+27175	27205	1796643970544867700	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install	7795e90ca6d4a972
+27246	27291	1796643970630792100	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-done	1d11f736229d6252
+27246	27291	1796643970630792100	CMakeFiles/imgui-populate-complete	1d11f736229d6252
+27211	27241	1796643970580435800	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test	6b32665a412d1f07
+63	121	1796643943419742800	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-mkdir	594ed1b9d251e798
+63	121	1796643943419742800	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-mkdir	594ed1b9d251e798
+129	26844	1796643970183558300	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-download	bb488308ad53064f
+27141	27170	1796643970506554500	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build	76e94d356462fe2e
+27073	27101	1796643970437893700	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch	9d1d2b288b05bb9b
+27246	27291	1796643970630792100	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-done	1d11f736229d6252
+26850	27069	0	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update	485ddb9cac16aaa1
+129	26844	1796643970183558300	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-download	bb488308ad53064f
+27175	27205	1796643970544867700	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install	7795e90ca6d4a972
+26850	27069	0	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update	485ddb9cac16aaa1
+86	328	0	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update	485ddb9cac16aaa1
+86	328	0	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update	485ddb9cac16aaa1
+335	366	1796644054871392200	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch	9d1d2b288b05bb9b
+335	366	1796644054871392200	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch	9d1d2b288b05bb9b
+372	403	1796644054904562500	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure	d693340d439bbf98
+372	403	1796644054904562500	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure	d693340d439bbf98
+410	438	1796644054945169800	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build	76e94d356462fe2e
+410	438	1796644054945169800	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build	76e94d356462fe2e
+444	472	1796644054977225200	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install	7795e90ca6d4a972
+444	472	1796644054977225200	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install	7795e90ca6d4a972
+478	509	1796644055009236400	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test	6b32665a412d1f07
+478	509	1796644055009236400	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test	6b32665a412d1f07
+516	563	1796644055072039100	CMakeFiles/imgui-populate-complete	1d11f736229d6252
+516	563	1796644055072039100	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-done	1d11f736229d6252
+516	563	1796644055072039100	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/CMakeFiles/imgui-populate-complete	1d11f736229d6252
+516	563	1796644055072039100	/mnt/c/Users/vanya/OneDrive/Рабочий стол/CG2026/lab3/build-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-done	1d11f736229d6252
